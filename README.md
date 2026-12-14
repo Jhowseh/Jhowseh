@@ -5,7 +5,7 @@
 
 ### <img src="assets/icons/user.svg" width="20" height="20"> Sobre mim
 
-- Desenvolvedor front-end na **[PBtec](https://github.com/PBtec)**
+- Desenvolvedor front-end e técnico N2 na **[PBtec](https://github.com/PBtec)**
 - Estudante de Ciência da Computação na **FPB**
 - João Pessoa, PB
 

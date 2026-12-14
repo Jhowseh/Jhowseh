@@ -5,11 +5,9 @@
 
 ### <img src="assets/icons/user.svg" width="20" height="20"> Sobre mim
 
-- 💻 Desenvolvedor front-end na **[PBtec](https://github.com/PBtec)**
-- 🎓 Estudante de Ciência da Computação na **FPB**
-- 📍 João Pessoa, PB
-- 🎨 Gosto de construir interfaces simples, rápidas e bem cuidadas
-- 🌱 Sempre aprendendo algo novo
+- Desenvolvedor front-end na **[PBtec](https://github.com/PBtec)**
+- Estudante de Ciência da Computação na **FPB**
+- João Pessoa, PB
 
 <br>
 
@@ -24,18 +22,18 @@
 
 ### <img src="assets/icons/folder.svg" width="20" height="20"> Projetos
 
-<a href="https://github.com/circulocarmesim/be-fit-app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-be-fit-app-dark.svg">
-    <img src="assets/card-be-fit-app-light.svg" width="49%" alt="be-fit-app">
-  </picture>
-</a>
-<a href="https://github.com/circulocarmesim/be-fit-server">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-be-fit-server-dark.svg">
-    <img src="assets/card-be-fit-server-light.svg" width="49%" alt="be-fit-server">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-pbtec-app-dark.svg">
+  <img src="assets/card-pbtec-app-light.svg" width="32%" alt="pbtec-app: App dos clientes da PBtec">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-pbtec-panel-dark.svg">
+  <img src="assets/card-pbtec-panel-light.svg" width="32%" alt="pbtec-panel: Painel web da equipe">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-pbtec-server-dark.svg">
+  <img src="assets/card-pbtec-server-light.svg" width="32%" alt="pbtec-server: API do app e do painel">
+</picture>
 
 <br>
 
